@@ -1,5 +1,5 @@
 /*
-Question to be addressed: what are the top skills based on salary?
+Question to be addressed: which skills are associated with higher salaries?
 - Look a the average salary associated with each skill for data analyst on-site positions.
 - Focuses on roles with specified salaries, regardless the location.
 Why? It reveals how different skills impact salary levels for data analyst and 
