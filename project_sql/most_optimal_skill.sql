@@ -1,5 +1,5 @@
 /*
-Question: what are the most optimal skills to learn in terms of high demand and salary?
+Question: what are the most optimal skills (in high demand and a high-paying skill)?
 - Identify skills in high demand and associated with high average salaries for data analyst roles.
 - Concentrates with on-site positions with specified salaries.
 Why? This targets skills that offer job security (high demand) and financial benefits (high salaries),
@@ -40,7 +40,7 @@ WITH skills_demand AS (
 )
 
 SELECT
-    skills_demand.skill_id,
+    skills_demand.skills,
     skills_demand.demand_count,
     ROUND(average_salary.avg_salary, 2) AS avg_salary
 FROM
