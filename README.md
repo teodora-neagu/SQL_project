@@ -51,6 +51,20 @@ ORDER BY
 	salary_year_avg DESC
 LIMIT 10;
 ```
+
+| job_id | job_title | company_name | job_location | job_schedule_type | salary_year_avg | job_posted_date |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 226942 | Data Analyst | Mantys | Anywhere | Full-time | 650000.0 | 2023-02-20 15:13:33 |
+| 1246069 | Data Analyst | Plexus Resource Solutions | Anywhere | Full-time | 165000.0 | 2023-12-08 09:16:37 |
+| 712473 | Data Analyst | Get It Recruit - Information Technology | Anywhere | Full-time | 165000.0 | 2023-08-14 16:01:19 |
+| 456042 | Data Analyst | Get It Recruit - Healthcare | Anywhere | Full-time | 151500.0 | 2023-09-25 10:59:56 |
+| 405581 | Data Analyst | CyberCoders | Anywhere | Full-time | 145000.0 | 2023-05-01 13:00:20 |
+| 479485 | Data Analyst | Level | Anywhere | Full-time | 145000.0 | 2023-03-15 16:59:55 |
+| 1090975 | Data Analyst | Uber | Anywhere | Full-time | 140500.0 | 2023-03-24 07:06:43 |
+| 1482852 | Data Analyst | Overmind | Anywhere | Full-time | 138500.0 | 2023-11-23 12:38:59 |
+| 1326467 | Data Analyst | EPIC Brokers | Anywhere | Full-time | 135000.0 | 2023-06-26 17:00:18 |
+| 479965 | Data Analyst | InvestM Technology LLC | Anywhere | Full-time | 135000.0 | 2023-02-26 01:04:44 |
+
 ### 2. Skills for Top Paying Jobs
 
 To understand what skills are required for the top-paying jobs, I joined the job postings with the skills data, providing insights into what employers value for high-compensation roles.
@@ -83,6 +97,10 @@ INNER JOIN skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
 ORDER BY
 	salary_year_avg DESC;
 ```
+![Too Paying skills](assets/chart_top_paying_jobs_skills.png)
+
+*Bar graph visualizing the salary the for the top skills for data analysts across diverse companies; graph generated with VSPlot*
+
 ### 3. In-Demand Skills for Data Analysts
 
 This query helped identify the skills most frequently requested in job postings, directing focus to areas with high demand. I was interested to look at those position that were on-site.
@@ -103,6 +121,14 @@ ORDER BY
     demand_count DESC
 LIMIT 5;
 ```
+| skills | demand_count |
+| :--- | :--- |
+| sql | 22393 |
+| excel | 14246 |
+| python | 13254 |
+| tableau | 11252 |
+| power bi | 9555 |
+
 ### 4. Skills Based on Salary
 
 Exploring the average salaries associated with different skills revealed which skills are the highest paying across thos position announced to be on-site.
@@ -127,6 +153,34 @@ ORDER BY
     avg_salary DESC
 LIMIT 25;
 ```
+| skill | avg_salary |
+| :--- | :--- |
+| redis | 128500.00 |
+| dynamodb | 115000.00 |
+| pytorch | 112500.00 |
+| tensorflow | 112500.00 |
+| npm | 111175.00 |
+| unify | 111175.00 |
+| bitbucket | 111175.00 |
+| node.js | 111175.00 |
+| elasticsearch | 109000.00 |
+| airflow | 106527.78 |
+| jupyter | 105605.56 |
+| ssis | 105429.52 |
+| mongo | 104625.00 |
+| kafka | 104529.17 |
+| scikit-learn | 103250.00 |
+| mongodb | 102798.43 |
+| ibm cloud | 102600.00 |
+| qlik | 102305.83 |
+| cassandra | 101250.00 |
+| t-sql | 101005.31 |
+| nosql | 100750.31 |
+| chef | 100500.00 |
+| bash | 100293.75 |
+| jenkins | 100000.00 |
+| mxnet | 100000.00 |
+
 ### 5. Most Optimal Skills to Learn
 
 Combining insights from demand and salary data, this query aimed to highlight the skills that are both in high demand and have high salaries, which can guide and focus for skill development.
@@ -178,7 +232,18 @@ ORDER BY
     avg_salary DESC
 LIMIT 10;
 ```
-
+| skills | demand_count | avg_salary |
+| :--- | :--- | :--- |
+| sql | 727 | 89946.85 |
+| excel | 478 | 80764.37 |
+| python | 417 | 93483.79 |
+| tableau | 395 | 88764.71 |
+| power bi | 288 | 86553.50 |
+| r | 234 | 91469.15 |
+| powerpoint | 97 | 81279.18 |
+| word | 90 | 77966.45 |
+| aws | 84 | 92484.16 |
+| sas | 83 | 84413.37 |
 
 # What I Learned
 
