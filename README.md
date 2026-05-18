@@ -254,7 +254,7 @@ Each query not only served to answer a specific question, but also learn and und
 - **Analytical Thinking**: developing the ability to translate real-world questions into actionable SQL queries that got insightful answers.
 
 # Conclusions
-
+## Insights
 From the analysis, several general insights emerged:
 
 1. **Top-Paying Data Analyst Jobs**: The highest-paying jobs for data analysts that allow remote work offer a wide range of salaries, the highest at $650,000!
@@ -263,4 +263,5 @@ From the analysis, several general insights emerged:
 4. **Skills with Higher Salaries**: Specialized skills, such as redis and dynamodb, are associated with the highest average salaries, indicating a premium on niche expertise.
 5. **Optimal Skills for Job Market Value**: SQL leads in demand and offers for a high average salary, positioning it as one of the most optimal skills for data analysts to learn to maximize their market value. Excel and Python are the second and third most optimal skills, respectively.
 
+## Closing thoughts
 This project developed my SQL skills and provided valuable insights into the data analyst job market. The findings from the analysis, while has educational purpose to learn a new data analysis skill has also served as a guide to prioritizing my skill development and understanding of what companies demand. This exploratory analysis highlights the importance of continuous learning and adaptation to the field of data analytics.
