@@ -1,5 +1,3 @@
-
-
 /*
 Question to solve: What are the top-paying data analyst jobs and the corresponding skills required?
 - Identify the top 10 highest-paying remote Data Analyst roles and the specific skills required.
@@ -26,5 +24,11 @@ WITH top_paying_jobs AS (
 	LIMIT 10
 
 )
-SELECT *
-FROM top_paying_jobs;
+SELECT
+	top_paying_jobs.*,
+	skills
+FROM top_paying_jobs
+INNER JOIN skills_job_dim ON top_paying_jobs.job_id = skills_job_dim.job_id
+INNER JOIN skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
+ORDER BY
+	salary_year_avg DESC;
