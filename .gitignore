@@ -1,2 +1,4 @@
 /.DS_Store
 /.vscodecsv_files/
+.vscode/
+csv_files/
