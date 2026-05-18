@@ -1,20 +1,21 @@
+
+
 /*
-Question to solve: What are the top-paying data analyst jobs?
-- Identify the top 10 highest-paying Data Analyst roles that are available remotely.
+Question to solve: What are the top-paying data analyst jobs and the corresponding skills required?
+- Identify the top 10 highest-paying remote Data Analyst roles and the specific skills required.
 - Focuses on job postings with specified salaries.
-- Why? Aims to highlight the top-paying opportunities for Data Analysts, offering insights into employment options and location flexibility.
+- Why? It provides an overview at which these high-paying jobs demand certain skills, 
+	helping jobs seekers understand what skills to develop to aling with top salaries.
 */
 
-
-SELECT
-	job_id,
-	job_title,
-	name AS company_name,
-	job_location,
-	job_schedule_type,
-	salary_year_avg,
-	job_posted_date
-FROM
+WITH top_paying_jobs AS (
+	SELECT
+		job_id,
+		job_title,
+		name AS company_name,
+		job_schedule_type,
+		salary_year_avg,
+	FROM
 	job_postings_fact
 LEFT JOIN company_dim ON job_postings_fact.company_id = company_dim.company_id
 WHERE
@@ -23,4 +24,7 @@ WHERE
 	salary_year_avg IS NOT NULL
 ORDER BY
 	salary_year_avg DESC
-LIMIT 10;
+LIMIT 10
+ )
+SELECT *
+FROM top_paying_jobs;
